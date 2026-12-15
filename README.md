@@ -38,3 +38,15 @@ SPI PIC TO PIC - MASTER&SLAVE:
 
 <img width="1807" height="1081" alt="SPI PIC TO PIC - MASTER SLAVE" src="https://github.com/user-attachments/assets/7b2efbf8-d50b-4bf2-a8b6-9f6a6c93099a" />
 
+<hr>
+
+UART PIC TO PIC - ITSELF:
+
+<img width="1385" height="681" alt="UART PIC TO PIC - ITSELF" src="https://github.com/user-attachments/assets/9e346a59-3dd9-4aa9-b0bb-c49e32fe5835" />
+
+<hr>
+
+UART PIC TO PIC - 2 MCUS:
+
+<img width="1549" height="928" alt="UART PIC TO PIC - MASTER SLAVE" src="https://github.com/user-attachments/assets/42a65797-0614-4b9f-988a-4fe561a2a6fe" />
+
